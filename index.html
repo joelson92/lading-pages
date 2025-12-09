@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OperaFood — Sistema para Bares, Choperias e Restaurantes</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero fade-section">
+        <h1>OperaFood</h1>
+        <p>O sistema completo para bares, choperias, restaurantes e lanchonetes.</p>
+        <a class="cta-btn" href="#showroom">Ver Telas do Sistema</a>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="history fade-section">
+        <h2>A Origem do OperaFood</h2>
+
+        <p>
+            O <strong>OperaFood</strong> nasceu após o desenvolvimento de um sistema piloto chamado 
+            <strong>Pobrejão</strong>, criado para atender às necessidades reais de uma choperia tradicional.
+        </p>
+
+        <p>
+            O piloto permitiu validar funções como pedidos, painel do garçom, KDS de cozinha, controle de mesas, 
+            estoque e fechamento de caixa — tudo em um ambiente real.
+        </p>
+
+        <p>
+            A partir dessa experiência prática, o sistema evoluiu para uma solução mais moderna, estável e escalável: 
+            o <strong>OperaFood</strong>, criado para estabelecimentos que desejam crescer com tecnologia.
+        </p>
+    </section>
+
+    <!-- SHOWROOM -->
+    <section class="showroom fade-section" id="showroom">
+        <h2>Showroom — Telas Reais do Sistema</h2>
+        <p>Visualize como o OperaFood funciona na prática</p>
+
+        <div class="showroom-grid">
+            <img src="images/screen1.png" alt="">
+            <img src="images/screen2.png" alt="">
+            <img src="images/screen3.png" alt="">
+            <img src="images/screen4.png" alt="">
+            <img src="images/screen5.png" alt="">
+            <img src="images/screen6.png" alt="">
+            <img src="images/screen7.png" alt="">
+            <img src="images/screen8.png" alt="">
+            <img src="images/screen9.png" alt="">
+        </div>
+    </section>
+
+    <!-- DESENVOLVEDOR -->
+    <section class="developer fade-section">
+        <h2>Desenvolvido por</h2>
+
+        <div class="developer-box">
+            <img src="images/developer.jpg" class="developer-photo" alt="Joelson Veras">
+
+            <h3>Joelson Veras</h3>
+            <p class="dev-role">Desenvolvedor Full Stack & Criador do OperaFood</p>
+
+            <p class="dev-text">
+                Desenvolvi o OperaFood com foco em velocidade, simplicidade e estabilidade. Meu objetivo é
+                entregar uma plataforma moderna e eficiente para bares, choperias, restaurantes e lanchonetes 
+                que desejam crescer com tecnologia.
+            </p>
+        </div>
+    </section>
+
+    <!-- ============================= -->
+    <!--   PLANOS DO OPERAFOOD        -->
+    <!-- ============================= -->
+
+    <section class="plans fade-section" id="plans">
+        <h2 class="plans-title">Planos OperaFood</h2>
+        <p class="plans-subtitle">Escolha o plano ideal para o seu negócio</p>
+
+        <div class="plans-container">
+
+            <!-- PLANO BÁSICO -->
+            <div class="plan-card">
+                <h3>Básico</h3>
+                <p class="price">R$ 49/mês</p>
+                <ul>
+                    <li>✔ Controle de Mesas</li>
+                    <li>✔ Pedidos Simples</li>
+                    <li>✔ Painel do Garçom</li>
+                    <li>✔ Relatórios Básicos</li>
+                </ul>
+                <button class="plan-btn">Contratar</button>
+            </div>
+
+            <!-- PLANO PROFISSIONAL -->
+            <div class="plan-card destaque">
+                <h3>Profissional</h3>
+                <p class="price">R$ 89/mês</p>
+                <ul>
+                    <li>✔ Tudo do Básico</li>
+                    <li>✔ KDS — Painel de Cozinha</li>
+                    <li>✔ Gestão de Estoque</li>
+                    <li>✔ Comandas Ilimitadas</li>
+                    <li>✔ Suporte Prioritário</li>
+                </ul>
+                <button class="plan-btn destaque-btn">Plano Mais Vendido</button>
+            </div>
+
+            <!-- PLANO PREMIUM -->
+            <div class="plan-card">
+                <h3>Premium</h3>
+                <p class="price">R$ 149/mês</p>
+                <ul>
+                    <li>✔ Tudo do Profissional</li>
+                    <li>✔ App Próprio para Garçom</li>
+                    <li>✔ Módulo Avançado de Relatórios</li>
+                    <li>✔ Atualizações Exclusivas</li>
+                </ul>
+                <button class="plan-btn">Contratar</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTATO / SUPORTE -->
+    <section class="contact fade-section" id="contact">
+        <h2>Suporte & Contato</h2>
+        <p>Envie sua dúvida ou solicitação abaixo.</p>
+
+        <div class="contact-whats-box">
+            <textarea id="whatsappMessage" placeholder="Digite sua mensagem..." rows="3"></textarea>
+
+            <div class="contact-actions">
+                <a class="btn email-btn" href="mailto:iadevs815@gmail.com">
+                    ✉️ Suporte por E-mail
+                </a>
+
+                <button class="btn whatsapp-btn" id="sendWhatsapp">
+                    💬 Enviar via WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULÁRIO DE E-MAIL -->
+    <section class="email-section fade-section">
+        <div class="email-card">
+            <h2>Envie um e-mail</h2>
+            <p>Preencha o formulário abaixo e enviaremos diretamente ao suporte.</p>
+
+            <input id="emailName" type="text" placeholder="Nome">
+            <input id="emailAddress" type="email" placeholder="E-mail">
+            <input id="emailSubject" type="text" placeholder="Assunto">
+            <textarea id="emailMessage" placeholder="Mensagem"></textarea>
+
+            <button class="email-submit" onclick="sendEmailMessage()">
+                Enviar mensagem
+            </button>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            © 2025 OperaFood — Sistema de Gestão  
+            <a href="mailto:iadevs815@gmail.com">Email</a>
+            <a href="https://wa.me/5591982921050" target="_blank">WhatsApp</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

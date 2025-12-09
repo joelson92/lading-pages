@@ -1,0 +1,452 @@
+/* ======================================= */
+/* RESET + BASE */
+/* ======================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #fafafa;
+    color: #222;
+}
+
+/* ======================================= */
+/* ANIMAÇÃO DE FADE */
+/* ======================================= */
+
+.fade-section {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s ease-in-out;
+}
+
+.fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ======================================= */
+/* HERO */
+/* ======================================= */
+
+.hero {
+    padding: 110px 20px 80px;
+    text-align: center;
+}
+
+.hero h1 {
+    color: #7a0a0a;
+    font-size: 48px;
+    font-weight: 800;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 19px;
+    color: #555;
+}
+
+.cta-btn {
+    margin-top: 28px;
+    display: inline-block;
+    padding: 14px 32px;
+    background: #b11111;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #8d0c0c;
+}
+
+/* ======================================= */
+/* HISTÓRIA */
+/* ======================================= */
+
+.history {
+    max-width: 900px;
+    margin: auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.history h2 {
+    font-size: 32px;
+    color: #7a0a0a;
+    margin-bottom: 20px;
+}
+
+.history p {
+    font-size: 17px;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+/* ======================================= */
+/* SHOWROOM */
+/* ======================================= */
+
+.showroom {
+    padding: 70px 20px;
+    text-align: center;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.showroom h2 {
+    font-size: 32px;
+    color: #7a0a0a;
+}
+
+.showroom p {
+    margin-bottom: 32px;
+    color: #555;
+}
+
+.showroom-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.showroom-grid img {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 5px 16px rgba(0,0,0,0.15);
+    transition: 0.25s;
+}
+
+.showroom-grid img:hover {
+    transform: scale(1.03);
+}
+
+/* ======================================= */
+/* DESENVOLVEDOR */
+/* ======================================= */
+
+.developer {
+    padding: 70px 20px 50px;
+    text-align: center;
+}
+
+.developer h2 {
+    font-size: 32px;
+    color: #7a0a0a;
+    margin-bottom: 30px;
+}
+
+.developer-box {
+    background: white;
+    max-width: 850px;
+    margin: auto;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.developer-photo {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
+
+.dev-role {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.dev-text {
+    max-width: 650px;
+    margin: auto;
+    font-size: 16px;
+    color: #444;
+}
+
+/* ======================================= */
+/* PLANOS */
+/* ======================================= */
+
+.plans {
+    padding: 70px 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.plans-title {
+    font-size: 32px;
+    color: #7a0a0a;
+    margin-bottom: 10px;
+}
+
+.plans-subtitle {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* GRID DOS CARDS */
+.plans-container {
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    gap: 24px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* CARD DO PLANO */
+.plan-card {
+    background: #fff;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+    transition: 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.plan-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.15);
+}
+
+.plan-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #7a0a0a;
+}
+
+.price {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+/* LISTA */
+.plan-card ul {
+    list-style: none;
+    text-align: left;
+    max-width: 240px;
+    margin: auto;
+    padding: 0;
+    margin-bottom: 22px;
+}
+
+.plan-card ul li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #444;
+}
+
+/* BOTÃO DO PLANO */
+.plan-btn {
+    width: 100%;
+    padding: 12px;
+    background: #b11111;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.plan-btn:hover {
+    background: #8d0c0c;
+}
+
+/* PLANO DESTACADO */
+.destaque {
+    border-color: #b11111;
+    transform: scale(1.05);
+}
+
+.destaque-btn {
+    background: #7a0a0a !important;
+}
+
+.destaque-btn:hover {
+    background: #5e0707 !important;
+}
+
+/* ======================================= */
+/* SUPORTE / WHATSAPP */
+/* ======================================= */
+
+.contact {
+    padding: 60px 20px 40px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 28px;
+    color: #7a0a0a;
+}
+
+.contact p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.contact-whats-box {
+    max-width: 480px;
+    margin: auto;
+}
+
+#whatsappMessage {
+    width: 100%;
+    height: 60px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    resize: none;
+    font-size: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    margin-bottom: 14px;
+}
+
+.contact-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 15px;
+    color: #fff;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+.email-btn {
+    background: #0a63d0;
+}
+
+.email-btn:hover {
+    background: #084fa7;
+}
+
+.whatsapp-btn {
+    background: #25d366;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebe5d;
+}
+
+/* ======================================= */
+/* FORMULÁRIO DE E-MAIL */
+/* ======================================= */
+
+.email-section {
+    padding: 40px 20px 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.email-card {
+    max-width: 480px;
+    width: 100%;
+    background: white;
+    padding: 32px;
+    border-radius: 22px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.email-card h2 {
+    text-align: center;
+    margin-bottom: 6px;
+    font-size: 26px;
+    color: #0a3f85;
+}
+
+.email-card p {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 22px;
+}
+
+.email-card input,
+.email-card textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #cdd3e5;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.email-card textarea {
+    height: 120px;
+}
+
+.email-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    background: #0a63d0;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.email-submit:hover {
+    background: #084fa7;
+}
+
+/* ======================================= */
+/* FOOTER */
+/* ======================================= */
+
+footer {
+    margin-top: 40px;
+    background: #111;
+    padding: 22px;
+    color: white;
+    text-align: center;
+}
+
+.footer-inner a {
+    color: #4aa3ff;
+    margin-left: 10px;
+    text-decoration: none;
+}
+
+/* ======================================= */
+/* RESPONSIVIDADE */
+/* ======================================= */
+
+@media (max-width: 650px) {
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .contact-actions {
+        flex-direction: column;
+    }
+
+    .plan-card {
+        transform: scale(1) !important;
+    }
+
+    .showroom-grid img {
+        max-height: 220px;
+    }
+}
